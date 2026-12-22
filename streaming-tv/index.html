@@ -823,7 +823,7 @@ window.addEventListener('DOMContentLoaded', function(){
     } else if (o.v) o.v.pause();
   }); }
   if ('IntersectionObserver' in window && !RM) {
-    var cio = new IntersectionObserver(function(en){ en.forEach(function(e){ clips[cards.indexOf(e.target)].seen = e.isIntersecting; }); syncClips(); }, { threshold: .15 });
+    var cio = new IntersectionObserver(function(en){ en.forEach(function(e){ clips[cards.indexOf(e.target)].seen = e.isIntersecting; }); syncClips(); }, { rootMargin: '500px 0px' });
     cards.forEach(function(c){ clips.push({ c: c, seen: false, v: null }); });
     cards.forEach(function(c){ cio.observe(c); });
   }
