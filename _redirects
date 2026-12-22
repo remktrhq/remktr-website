@@ -3,6 +3,12 @@
 /audit   /growthleak-a/  301
 /audit/  /growthleak-a/  301
 
+# Streaming TV landing page (2026-12-21): the CTA address remktr.com/STV lands on /streaming-tv/
+/stv           /streaming-tv/  301
+/stv/          /streaming-tv/  301
+/STV           /streaming-tv/  301
+/STV/          /streaming-tv/  301
+
 # Case studies (2026-10-30): client brands are never named in public. The six HubSpot case-study pages carried one
 # study under six titles; it lives on, anonymized, at /case-studies/amazon-dsp-branded-search-revenue-bedding-brand/. The other five, their
 # "3d9f" copies and the author page go to the case-study index.
